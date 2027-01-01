@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ornament-emerald: #083d31;
+    --ornament-black: #070707;
+    --ornament-gold: #e4aa20;
+    --ornament-gold-hover: #f0b933;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: #070707;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+.font-ornament-serif {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-ornament-sans {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
